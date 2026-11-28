@@ -1,0 +1,22 @@
+{
+  "name": "onten-2022-back",
+  "version": "1.0.0",
+  "private": true,
+  "description": "甲陽掲示板 サーバー (WebSocket + 静的ファイル配信)",
+  "scripts": {
+    "wss": "node wss.js",
+    "https": "node https.js",
+    "id": "node get_user_id.js",
+    "ip": "node get_user_ip.js",
+    "punish": "node punish.js",
+    "utf": "node utf_console.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "mysql2": "^3.24.6",
+    "nodemailer": "^10.6.1",
+    "ws": "^8.23.1"
+  }
+}

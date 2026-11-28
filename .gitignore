@@ -1,0 +1,24 @@
+# 秘密情報 (証明書・DBパスワード・メール認証情報)
+secrets/
+.env
+.env.*
+*.pem
+*.key
+
+# 依存パッケージ
+node_modules/
+
+# ログ
+*.log
+npm-debug.log*
+logs/
+
+# OS・エディタが作るファイル
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+.idea/
+
+# Claude Code の個人設定
+.claude/

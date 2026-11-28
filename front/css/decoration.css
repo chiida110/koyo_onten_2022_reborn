@@ -1,0 +1,616 @@
+.aliceblue {
+  color:AliceBlue;
+}
+
+.antiquewhite  {
+  color:AntiqueWhite;
+}
+
+.aqua {
+ color: Aqua;
+}
+
+.aquamarine {
+ color:Aquamarine ;
+}
+
+.azure {
+ color:Azure ;
+}
+
+.beige {
+ color:Beige ;
+}
+
+.bisque {
+ color:Bisque ;
+}
+
+.black {
+ color:Black ;
+}
+
+.blanchedalmond {
+ color:BlanchedAlmond ;
+}
+
+.blue {
+ color:Blue ;
+}
+
+.blueviolet {
+ color:BlueViolet ;
+}
+
+.brown {
+ color:Brown ;
+}
+
+.burlywood {
+ color:BurlyWood ;
+}
+
+.cadetblue {
+ color:CadetBlue ;
+}
+
+.chartreuse {
+ color:Chartreuse ;
+}
+
+.chocolate {
+ color:Chocolate ;
+}
+
+.coral {
+ color:Coral ;
+}
+
+.cornflowerblue {
+ color:CornflowerBlue ;
+}
+
+.cornsilk {
+ color:Cornsilk ;
+}
+
+.crimson {
+ color:Crimson ;
+}
+
+.cyan {
+ color:Cyan ;
+}
+
+.darkblue {
+ color:DarkBlue ;
+}
+
+.darkcyan {
+ color:DarkCyan ;
+}
+
+.darkgoldenrod {
+ color:DarkGoldenRod ;
+}
+
+.darkgray {
+ color:DarkGray ;
+}
+
+.darkgreen {
+ color:DarkGreen ;
+}
+
+.darkkhaki {
+ color:DarkKhaki ;
+}
+
+.darkmagenta {
+ color:DarkMagenta ;
+}
+
+.darkolivegreen {
+ color:DarkOliveGreen ;
+}
+
+.darkorange {
+ color:Darkorange ;
+}
+
+.darkorchid {
+ color:DarkOrchid ;
+}
+
+.darkred {
+ color:DarkRed ;
+}
+
+.darksalmon {
+ color:DarkSalmon ;
+}
+
+.darkseagreen {
+ color:DarkSeaGreen ;
+}
+
+.darkslateblue {
+ color:DarkSlateBlue ;
+}
+
+.darkslategray {
+ color:DarkSlateGray ;
+}
+
+.darkturquoise {
+ color:DarkTurquoise ;
+}
+
+.darkviolet {
+ color:DarkViolet ;
+}
+
+.deeppink {
+ color:DeepPink ;
+}
+
+.deepskyblue {
+ color:DeepSkyBlue ;
+}
+
+.dimgray {
+ color:DimGray ;
+}
+
+.dodgerblue {
+ color:DodgerBlue ;
+}
+
+.firebrick {
+ color:FireBrick ;
+}
+
+.floralwhite {
+ color:FloralWhite ;
+}
+
+.forestgreen {
+ color:ForestGreen ;
+}
+
+.fuchsia {
+ color:Fuchsia ;
+}
+
+.gainsboro {
+ color:Gainsboro ;
+}
+
+.ghostwhite {
+ color:GhostWhite ;
+}
+
+.gold {
+ color:Gold ;
+}
+
+.goldenrod {
+ color:GoldenRod ;
+}
+
+.gray {
+ color:Gray ;
+}
+
+.green {
+ color:Green ;
+}
+
+.greenyellow {
+ color:GreenYellow ;
+}
+
+.honeydew {
+ color:HoneyDew ;
+}
+
+.hotpink {
+ color:HotPink ;
+}
+
+.indianred  {
+ color:IndianRed  ;
+}
+
+.indigo  {
+ color:Indigo  ;
+}
+
+.ivory {
+ color:Ivory ;
+}
+
+.khaki {
+ color:Khaki ;
+}
+
+.lavender {
+ color:Lavender ;
+}
+
+.lavenderblush {
+ color:LavenderBlush ;
+}
+
+.lawngreen {
+ color:LawnGreen ;
+}
+
+.lemonchiffon {
+ color:LemonChiffon ;
+}
+
+.lightblue {
+ color:LightBlue ;
+}
+
+.lightcoral {
+ color:LightCoral ;
+}
+
+.lightcyan {
+ color:LightCyan ;
+}
+
+.lightgoldenrodyellow {
+ color:LightGoldenRodYellow ;
+}
+
+.lightgray {
+ color:LightGray ;
+}
+
+.lightgreen {
+ color:LightGreen ;
+}
+
+.lightpink {
+ color:LightPink ;
+}
+
+.lightsalmon {
+ color:LightSalmon ;
+}
+
+.lightseagreen {
+ color:LightSeaGreen ;
+}
+
+.lightskyblue {
+ color:LightSkyBlue ;
+}
+
+.lightslategray {
+ color:LightSlateGray ;
+}
+
+.lightsteelblue {
+ color:LightSteelBlue ;
+}
+
+.lightyellow {
+ color:LightYellow ;
+}
+
+.lime {
+ color:Lime ;
+}
+
+.limegreen {
+ color:LimeGreen ;
+}
+
+.linen {
+ color:Linen ;
+}
+
+.magenta {
+ color:Magenta ;
+}
+
+.maroon {
+ color:Maroon ;
+}
+
+.mediumaquamarine {
+ color:MediumAquaMarine ;
+}
+
+.mediumblue {
+ color:MediumBlue ;
+}
+
+.mediumorchid {
+ color:MediumOrchid ;
+}
+
+.mediumpurple {
+ color:MediumPurple ;
+}
+
+.mediumseagreen {
+ color:MediumSeaGreen ;
+}
+
+.mediumslateblue {
+ color:MediumSlateBlue ;
+}
+
+.mediumspringgreen {
+ color:MediumSpringGreen ;
+}
+
+.mediumturquoise {
+ color:MediumTurquoise ;
+}
+
+.mediumvioletred {
+ color:MediumVioletRed ;
+}
+
+.midnightblue {
+ color:MidnightBlue ;
+}
+
+.mintcream {
+ color:MintCream ;
+}
+
+.mistyrose {
+ color:MistyRose ;
+}
+
+.moccasin {
+ color:Moccasin ;
+}
+
+.navajowhite {
+ color:NavajoWhite ;
+}
+
+.navy {
+ color:Navy ;
+}
+
+.oldLace {
+ color:OldLace ;
+}
+
+.olive {
+ color:Olive ;
+}
+
+.olivedrab {
+ color:OliveDrab ;
+}
+
+.orange {
+ color:Orange ;
+}
+
+.orangered {
+ color:OrangeRed ;
+}
+
+.orchid {
+ color:Orchid ;
+}
+
+.palegoldenrod {
+ color:PaleGoldenRod ;
+}
+
+.palegreen {
+ color:PaleGreen ;
+}
+
+.paleturquoise {
+ color:PaleTurquoise ;
+}
+
+.palevioletred {
+ color:PaleVioletRed ;
+}
+
+.papayawhip {
+ color:PapayaWhip ;
+}
+
+.peachpuff {
+ color:PeachPuff ;
+}
+
+.peru{
+ color:Peru;
+}
+
+.pink {
+ color:Pink ;
+}
+
+.plum {
+ color:Plum ;
+}
+
+.powderblue {
+ color:PowderBlue ;
+}
+
+.purple {
+ color:Purple ;
+}
+
+.red {
+ color:Red ;
+}
+
+.rosybrown {
+ color:RosyBrown ;
+}
+
+.royalblue {
+ color:RoyalBlue ;
+}
+
+.saddlebrown {
+ color:SaddleBrown ;
+}
+
+.salmon {
+ color:Salmon ;
+}
+
+.sandybrown {
+ color:SandyBrown ;
+}
+
+.seagreen {
+ color:SeaGreen ;
+}
+
+.seashell {
+ color:SeaShell ;
+}
+
+.sienna {
+ color:Sienna ;
+}
+
+.silver {
+ color:Silver ;
+}
+
+.skyblue {
+ color:SkyBlue ;
+}
+
+.slateblue {
+ color:SlateBlue ;
+}
+
+.slategray{
+ color:SlateGray;
+}
+
+.snow {
+ color:Snow ;
+}
+
+.springgreen {
+ color:SpringGreen ;
+}
+
+.steelblue {
+ color:SteelBlue ;
+}
+
+.tan {
+ color:Tan ;
+}
+
+.teal {
+ color:Teal ;
+}
+
+.thistle {
+ color:Thistle ;
+}
+
+.tomato {
+ color:Tomato ;
+}
+
+.turquoise {
+ color:Turquoise ;
+}
+
+.violet{
+ color:Violet;
+}
+
+.wheat {
+ color:Wheat ;
+}
+
+.white {
+ color:White ;
+}
+
+.whitesmoke {
+ color:WhiteSmoke ;
+}
+
+.yellow {
+ color:Yellow ;
+}
+
+.yellowgreen {
+ color:YellowGreen ;
+}
+
+.verylarge{
+  font-size: 2.5rem;
+}
+
+.large{
+  font-size: 2.0rem;
+}
+
+.small{
+  font-size: 1.0rem;
+}
+
+.verysmall{
+  font-size: 0.5rem;
+}
+
+.bold{
+  font-weight: 600;
+}
+
+.italic{
+  display:inline-block;
+  transform: skewX(-20deg);
+}
+
+.underline{
+  text-decoration: underline;
+}
+
+.linethrough{
+  text-decoration: line-through
+}
+
+.border{
+  border: solid 1px black
+}
+
+.bordertop{
+  border-top: solid 1px black
+}
+
+.borderbottom{
+  border-bottom: solid 1px black
+}
+
+.borderleft{
+  border-left: solid 1px black
+}
+
+.borderright{
+  border-right: solid 1px black
+}
+
+.textshadow{
+  text-shadow: 2px 2px 3px silver
+}

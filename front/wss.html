@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-241707715-1"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'UA-241707715-1');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link href="css/wss.css" rel="stylesheet" type="text/css">
+    <link href="css/decoration.css" rel="stylesheet" type="text/css">
+    <link rel="icon" href="svg/favicon.svg" type="image/svg+xml">
+    <title>甲陽掲示板</title>
+</head>
+<body>
+    <div id="home_div">
+      <div id="title_container">
+        <p id="home_title">甲陽掲示板</p>
+      </div>
+      <p id="home_log">接続しています...</p>
+      <button class="top_button" id="home_show_rooms">スレッド一覧</button>
+      <p class="home_notice" style="text-align:right;">このサイトでは一部機能にCookieを使用しています<br>あまりにも不適切な発言は控えてください。相応の処置をします。</p>
+    </div>
+    <div id="room_div">
+      <div>
+        <button class="top_button" id="room_home">ホーム</button>
+        <form method="post" id="create_room_form" onsubmit="return false">
+          <p id="room_notice">スレッド作成は12時間に一回までです</p>
+          <input type="text" id="room_name" placeholder="スレッドを作成(32文字まで)">
+          <span id="name_counter">0/32</span>
+          <button class="submit_button" id="name_submit">スレッド作成</button>
+        </form>
+        <p id="room_log">接続しています...</p>
+      </div>
+      <div id="room_container"></div>
+    </div>
+    <div id="comment_div">
+      <div>
+        <button class="top_button" id="comment_home">ホーム</button>
+        <button class="top_button" id="comment_show_rooms">スレッド一覧</button>
+        <p id="cur_room">　</p>
+        <form method="post" id="message_form" onsubmit="return false">
+          <textarea class="textarea" id="message_content" placeholder="投稿内容を入力(256文字まで)"></textarea>
+          <div>
+            <span id="message_counter">0/256</span>
+            <button class="submit_button" id="message_submit">送信</button>
+          </div>
+        </form>
+        <p id="comment_log">接続しています...</p>
+        <button id="prev_button"></button>
+        <button id="next_button"></button>
+        <button id="report_button">通報</button>
+      </div>
+      <div id="comment_container"></div>
+    </div>
+    <div id="report_div">
+      <button class="top_button" id="report_comment">コメントに戻る</button>
+      <form method="post" id="report_form" onsubmit="return false">
+        <p>迷惑行為や、その他報告・要望などを書き込んでください。管理者に送信されます。</p>
+        <textarea class="textarea" id="report_content" placeholder="送信内容を入力(1000文字まで)"></textarea>
+        <div>
+          <span id="report_counter">0/1000</span>
+          <button class="submit_button" id="report_submit">送信</button>
+        </div>
+        <p id="report_log">接続しています...</p>
+      </form>
+    </div>
+    <script type="module" src="js/wss.js"></script>
+</body>
+</html>
